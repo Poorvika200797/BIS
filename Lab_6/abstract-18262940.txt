@@ -1,0 +1,28 @@
+1. IEEE Trans Image Process. 2000;9(12):2018-26. doi: 10.1109/83.887970.
+
+Real-time morphology processing using highly parallel 2-D cellular automata 
+CAM2.
+
+Ikenaga T(1), Ogura T.
+
+Author information:
+(1)NTT Lifestyle and Environmental technology Laboratories, Kanagawa 243-0198, 
+Japan. ikenaga@aecl.ntt.co.jp
+
+Mathematical morphology is a promising computer paradigm based on set theory and 
+has many applications in image processing. Although some architectures have been 
+proposed, there are as yet no compact, practical computers that can handle a 
+variety of morphological operations with large, complex structuring elements at 
+video rates. This has prevented the great potential of morphology from being 
+fully realized. This paper describes a morphology processing method that uses a 
+highly parallel two-dimensional (2-D) cellular automaton architecture called it 
+CAM2 (Cellular AutoMata on Content Addressable Memory). New mapping methods 
+achieve high-throughput complex morphology processing. Evaluation results show 
+that CAM2 performs one morphological operation for basic structuring elements 
+within 30 micros. Furthermore, CAM2 can also handle an extremely large and 
+complex structuring element of 100x100 at video rates. CAM2 will increase the 
+potential use of morphology and make a significant contribution to the 
+development of various real-time image processing systems.
+
+DOI: 10.1109/83.887970
+PMID: 18262940
